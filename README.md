@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/과목-%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99-FADADD?style=for-the-badge&labelColor=FDE2E4" />
-  <img src="https://img.shields.io/badge/파일-15개-E2ECE9?style=for-the-badge&labelColor=BEE1E6" />
+  <img src="https://img.shields.io/badge/파일-16개-E2ECE9?style=for-the-badge&labelColor=BEE1E6" />
 </p>
 
 ---
@@ -19,6 +19,7 @@
 - [간호정보학_정리.pdf](%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99_%EC%A0%95%EB%A6%AC.pdf)
 - [간호정보학_챕터17_자료조사.hwp](%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99_%EC%B1%95%ED%84%B017_%EC%9E%90%EB%A3%8C%EC%A1%B0%EC%82%AC.hwp)
 - [간호정보학_챕터7-8.pdf](%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99_%EC%B1%95%ED%84%B07-8.pdf)
+- [요약.hwpx](%EC%9A%94%EC%95%BD.hwpx)
 - [챕터13-15_간호정보학.pdf](%EC%B1%95%ED%84%B013-15_%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99.pdf)
 - [챕터1_간호정보학.pdf](%EC%B1%95%ED%84%B01_%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99.pdf)
 - [챕터2_간호정보학.pdf](%EC%B1%95%ED%84%B02_%EA%B0%84%ED%98%B8%EC%A0%95%EB%B3%B4%ED%95%99.pdf)
